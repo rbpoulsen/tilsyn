@@ -1,12 +1,12 @@
 // Offline-cache for app-skallen + bedst-muligt cache af OSM-kortfliser
-const VERSION = 'tilsyn-v2';
+const VERSION = 'tilsyn-v3';
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
-  'vendor/leaflet.js', 'vendor/leaflet.css', 'vendor/exifr.lite.umd.js', 'vendor/exceljs.min.js',
-  'icons/icon-192.png',
-  'brand/logo-1-prioritet.png', 'brand/buen-blaa-20.png',
-  'fonts/montserrat-latin-300-normal.woff2', 'fonts/montserrat-latin-400-normal.woff2',
-  'fonts/montserrat-latin-700-normal.woff2', 'fonts/montserrat-latin-900-normal.woff2'
+  'leaflet.js', 'leaflet.css', 'exifr.lite.umd.js', 'exceljs.min.js',
+  'icon-192.png',
+  'logo-1-prioritet.png', 'buen-blaa-20.png',
+  'montserrat-latin-300-normal.woff2', 'montserrat-latin-400-normal.woff2',
+  'montserrat-latin-700-normal.woff2', 'montserrat-latin-900-normal.woff2'
 ];
 const TILES = 'tilsyn-tiles';
 const MAX_TILES = 2000;

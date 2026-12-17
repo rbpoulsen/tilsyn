@@ -699,8 +699,8 @@ async function exportProject(p) {
     if (p.description) { ws.getCell('A4').value = p.description; ws.getCell('A4').font = font({ size: 8 }); }
 
     const [logoBuf, buenBuf] = await Promise.all([
-      fetch('brand/logo-1-prioritet.png').then(r => r.arrayBuffer()).catch(() => null),
-      fetch('brand/buen-blaa-20.png').then(r => r.arrayBuffer()).catch(() => null)
+      fetch('logo-1-prioritet.png').then(r => r.arrayBuffer()).catch(() => null),
+      fetch('buen-blaa-20.png').then(r => r.arrayBuffer()).catch(() => null)
     ]);
     if (logoBuf) {
       const LOGO_H = 44, LOGO_W = Math.round(LOGO_H * 1600 / 530), CLEAR = LOGO_H / 2;
